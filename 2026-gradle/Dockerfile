@@ -3,7 +3,7 @@ FROM maxkratz/texlive:2026
 LABEL maintainer="Max Kratz <github@maxkratz.com>"
 
 # Config
-ARG GRADLE_VERSION=9.9.3
+ARG GRADLE_VERSION=9.9.4
 
 # Install OpenJDK 21
 RUN apt-get update -q && \
